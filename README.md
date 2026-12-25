@@ -2,7 +2,7 @@
 
 2027년 1월분~ 예정 요율 기준으로 세금·4대보험과 고정비를 빼고, 한 달에 얼마 남는지 계산하는 무료 웹 계산기입니다.
 
-- 공개 주소: https://hayoungv.github.io/my-paycheck-left/
+- 공개 주소: https://flow-workshop.github.io/my-paycheck-left/
 - 설치·로그인·서버 없이 브라우저에서 바로 계산됩니다. (단일 정적 HTML · 외부 스크립트·폰트 요청 없음)
 
 ## 입력
